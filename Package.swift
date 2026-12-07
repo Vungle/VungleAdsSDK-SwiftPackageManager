@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
                     name: "VungleAdsSDK",
-                    url: "https://vungle2-cdn-prod.s3.amazonaws.com/sdks/ios/SwiftPackageManager/VungleAds-7.8.0.zip",
-                    checksum: "dd97b59136a34a849d837de674013735b98f034a48995e8fd17ee98a1982b458"
+                    url: "https://vungle2-cdn-prod.s3.amazonaws.com/sdks/ios/SwiftPackageManager/VungleAds-7.8.1.zip",
+                    checksum: "3c5822b3ddddd8a6e83be2270ca6ed71d12a267151421f7615b408be4afd5fcb"
         )
     ]
 )
